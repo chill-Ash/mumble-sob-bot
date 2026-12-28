@@ -1,0 +1,17 @@
+{
+  "name": "sob-tracker-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Discord sob reaction tracker with Components V2 cards",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.26.0",
+    "dotenv": "^16.6.1"
+  }
+}
